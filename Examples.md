@@ -32,7 +32,7 @@ $filter['price'] = array(
 // incorrect).
 $filter['real_price'] = array(
 	'field' => 'real_price', // this is required for calculated field 'real_price'
-	'clause' => 'p.real_price BETWEEN ? AND ?',
+	'clause' => 'real_price BETWEEN ? AND ?',
 	'query_params' => array($min, $max)
 );
 
@@ -40,17 +40,17 @@ $filter['real_price'] = array(
 // ((real_price BETWEEN $min1 AND $max1) OR (real_price BETWEEN $min2 AND $max2)) AND (real_price < $max3)
 $filter['real_price1'] = array(
 	'having_group' => 'complex_real_price1',
-	'clause' => 'p.real_price BETWEEN ? AND ?',
+	'clause' => 'real_price BETWEEN ? AND ?',
 	'query_params' => array($min1, $max1)
 );
 $filter['real_price2'] = array(
 	'having_group' => 'complex_real_price1',
-	'clause' => 'p.real_price BETWEEN ? AND ?',
+	'clause' => 'real_price BETWEEN ? AND ?',
 	'query_params' => array($min2, $max2)
 );
 $filter['real_price3'] = array(
 	'having_group' => 'complex_real_price2',
-	'clause' => 'p.real_price < ?',
+	'clause' => 'real_price < ?',
 	'query_param' => $max3
 );
 
