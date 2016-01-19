@@ -1,5 +1,3 @@
-Filtering products
-==================
 This is an example on using product filter parameters. `$this` in the example is
 an instance of `PC_controller_pc_shop`.
 
